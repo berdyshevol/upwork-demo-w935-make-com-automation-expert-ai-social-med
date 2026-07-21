@@ -1,0 +1,13 @@
+{
+  "total": 8,
+  "passing": 8,
+  "spec_files": [
+    "tests/dashboard.spec.ts",
+    "tests/generate.spec.ts",
+    "tests/review.spec.ts",
+    "tests/schedule.spec.ts",
+    "tests/regenerate.spec.ts",
+    "tests/byok.spec.ts",
+    "tests/settings.spec.ts"
+  ]
+}
