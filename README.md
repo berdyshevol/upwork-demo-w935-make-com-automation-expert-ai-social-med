@@ -1,5 +1,10 @@
 # PostPilot — AI Social Publishing Pipeline (Demo)
 
+## Live demo
+
+https://upwork-demo-w935-make-com-automatio.vercel.app
+
+
 A working, deployable stand-in for a **Make.com + OpenAI + Metricool** social
 automation. It proves the automation logic end-to-end: detect approved media →
 generate SEO-optimized, per-platform content with AI → route it through a human
